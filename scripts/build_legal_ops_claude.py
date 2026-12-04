@@ -43,6 +43,7 @@ def main():
         "name": "general-legal-ops",
         "version": source_manifest["version"],
         "description": "Design an in-house legal intake, approvals, and routing workflow with General Legal.",
+        "license": "CC0-1.0",
         "author": {"name": "General Legal"},
         "homepage": "https://general.legal",
     }
@@ -56,6 +57,17 @@ Start by describing one request that keeps coming back incomplete. Claude can dr
 The plugin references General Legal's OAuth matters MCP. Use one enabled connection to this service to avoid duplicate tools. Confirm the connected organization before proceeding. In a synthetic dry run, do not connect an account or call tools.
 
 This zip contains a Claude plugin folder, not a standalone skill upload. For an individual skill upload, use the separate `legal-ops-in-a-box-skill.zip`.
+
+## License
+
+General Legal dedicates its new material in this Claude companion under CC0 1.0 Universal
+(`CC0-1.0`). This covers Legal Ops in a Box, this README, and the companion manifest and
+connector configuration. See the bundled [LICENSE](LICENSE).
+
+The pre-existing Matters skill and OAuth guide retain their original terms and notices.
+The dedication grants no rights in third-party material, trademarks, or access to the
+hosted service. Use of the service remains subject to the applicable service and
+engagement terms.
 """
     write_zip(out / f"{SKILL}-skill.zip", {f"{SKILL}/SKILL.md": skill})
     # Preserve the Matters skill's local OAuth reference and point the OAuth guide's
@@ -67,6 +79,7 @@ This zip contains a Claude plugin folder, not a standalone skill upload. For an 
     write_zip(out / "general-legal-ops-claude-plugin.zip", {
         ".claude-plugin/plugin.json": json_bytes(manifest),
         ".mcp.json": json_bytes(connector),
+        "LICENSE": (ROOT / "packaging" / "claude" / "LICENSE").read_bytes(),
         "README.md": readme,
         f"skills/{SKILL}/SKILL.md": skill,
         f"skills/{MATTERS}/SKILL.md": matters,
