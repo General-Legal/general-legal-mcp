@@ -47,9 +47,11 @@ def main():
         "homepage": "https://general.legal",
     }
     connector = {"mcpServers": {MCP: {"type": "http", "url": endpoint}}}
-    readme = b"""# General Legal Legal Ops
+    readme = b"""# General Legal Ops
 
-Internal pilot package. Use Legal Ops in a Box to map legal intake, draft a routing policy and queue view, and preview an attorney handoff. No matter is opened or file sent by the planning workflow.
+Use Legal Ops in a Box to map legal intake, draft a routing policy and queue view, and preview an attorney handoff. No matter is opened or file sent by the planning workflow.
+
+Start by describing one request that keeps coming back incomplete. Claude can draft a reply or tracker row before mapping the rest of the workflow.
 
 The plugin references General Legal's OAuth matters MCP. Use one enabled connection to this service to avoid duplicate tools. Confirm the connected organization before proceeding. In a synthetic dry run, do not connect an account or call tools.
 

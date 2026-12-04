@@ -7,6 +7,12 @@ description: Set up legal ops for an in-house team. Use to map legal intake, app
 
 Help the intake owner design a workflow around their existing systems, not migrate them. Start with one high-friction request type. The host supplies reasoning, tools, and permissions; this skill grants none. Planning does not open matters, transfer files, send messages, change records, or enable automations.
 
+## First, give the user a quick win
+
+Lead with one small piece of real work in the chat before the broader interview or connector inventory. Use a request or friction point the user already mentioned. If you have enough context, deliver the draft in your first reply. Otherwise ask one focused question, such as “What's one legal request you keep chasing?” Use their answer to produce something they can copy immediately. If they prefer to explore, use a clearly fictional request.
+
+Choose a result that fits their example: a two-line reply requesting the one missing detail, a tracker row showing who owes the next decision, or a short approval request they can reuse. For example, when a vendor request lacks the value needed for routing, draft “What is the total contract value, and in which currency? I’ll use that to identify the right reviewer.” Keep unknowns visible and keep all activity in chat. Ask whether this would save them a step, then use their correction or confirmation to build the wider workflow. If the user already requested the full kit, lead with the useful draft and continue in the same response.
+
 ## 1. Discover and interview
 
 Ask what comes in, where it arrives, how a recent example moved, and where it stalled. Reuse what the user already gave; ask only for facts that change the route. Offer a fictional example, or a short interview by voice if the host supports it.
