@@ -27,7 +27,14 @@ The plugin connects the OAuth matters service and the separate incorporation ser
 | `docs/oauth.md` | OAuth connection and legal-matter workflows |
 | `docs/agents.md` | API-key access, signup/recovery, and legal-matter workflows |
 | `skills/legal-matters/` | Instructions for the installed OAuth matters connection |
+| `skills/legal-ops-in-a-box/` | Map legal intake and approvals, draft automations, and propose matter handoffs |
 | `skills/company-formation/` | Incorporation instructions |
+
+## Legal Ops in a Box
+
+Ask your assistant to use Legal Ops in a Box and describe one request you keep chasing. For example, “Vendor requests keep reaching me without a contract value. Help me fix our intake.” The skill starts with a draft you can use on that request, then helps you map the wider workflow. You review any proposed handoff before anything is sent.
+
+If your host offers a skill picker, select `legal-ops-in-a-box`. Existing plugin installations may need a refresh to pick up the skill.
 
 ## Support
 
