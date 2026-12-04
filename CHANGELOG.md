@@ -2,7 +2,7 @@
 
 ## 1.4.0 - Unreleased
 
-- Added Legal Ops in a Box alongside the Matters skill, with a synthetic intake and approval demo.
+- Added Legal Ops in a Box alongside the Matters skill to help clients draft intake replies, map approvals, and plan handoffs.
 
 ## 1.3.2 - 2026-11-06
 

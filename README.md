@@ -32,9 +32,9 @@ The plugin connects the OAuth matters service and the separate incorporation ser
 
 ## Legal Ops in a Box
 
-With the updated plugin loaded, select `legal-ops-in-a-box` if your host lists skills, or ask it to use Legal Ops in a Box to design your intake workflow. It starts with one small, usable draft from a request you describe, then uses the host's available capabilities and refers to `legal-matters` for matter handling. Existing installs need to refresh from a version that includes the skill. Connecting just the MCP endpoint does not install plugin skills.
+Ask your assistant to use Legal Ops in a Box and describe one request you keep chasing. For example, “Vendor requests keep reaching me without a contract value. Help me fix our intake.” The skill starts with a draft you can use on that request, then helps you map the wider workflow. You review any proposed handoff before anything is sent.
 
-Try the [synthetic demo and Claude pilot packaging guide](docs/legal-ops-demo.md) from a checkout. The demo has a chat-only path with no credentials or live routing.
+If your host offers a skill picker, select `legal-ops-in-a-box`. Existing plugin installations may need a refresh to pick up the skill.
 
 ## Support
 
